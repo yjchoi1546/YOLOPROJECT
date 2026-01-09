@@ -1,0 +1,28 @@
+.venv/
+data/
+
+# Large model files (>10MB)
+*.pt
+FastSAM-s.pt
+FastSAM-x.pt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Environment files
+.python-version
+uv.lock
+
+# Large training outputs
+runs/
+myresult/
+
+# OS files
+.DS_Store
+Thumbs.db
